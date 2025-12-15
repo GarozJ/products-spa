@@ -5,6 +5,7 @@ import { Product } from '../../models/product.model';
   selector: 'app-product-card',
   templateUrl: './product-card.html'
 })
+
 export class ProductCard {
 
   @Input() product!: Product;
